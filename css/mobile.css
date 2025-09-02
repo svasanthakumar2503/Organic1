@@ -1,0 +1,120 @@
+/* mobile.css - with Bootstrap enhancements */
+
+@media (max-width: 768px) {
+
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .navbar .menu {
+    display: block;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+
+  .navbar-nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .navbar-nav.show {
+    display: flex !important;
+  }
+
+  .navbar-nav .nav-item {
+    width: 100%;
+    text-align: left;
+    margin: 10px 0;
+  }
+
+  /* Searchbar */
+  .searchbar {
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  /* Header Banner */
+  .header-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Categories */
+  .category-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .category-list img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Product Section */
+  .product-section {
+    padding: 10px;
+  }
+
+  .product-card {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .product-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Mid Banners */
+  .mid-banner-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .left-banner,
+  .right-banner {
+    width: 100%;
+  }
+
+  .left-banner img,
+  .right-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Footer */
+  .log {
+    padding: 15px;
+    text-align: center;
+  }
+
+  .log-sign {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .log-sign a {
+    margin: 5px 0;
+  }
+
+  .copyright {
+    font-size: 0.9rem;
+    text-align: center;
+    padding: 10px;
+  }
+}
